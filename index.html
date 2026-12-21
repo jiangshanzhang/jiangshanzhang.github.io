@@ -31,7 +31,7 @@ nav a[aria-current]:after{content:'';position:absolute;bottom:-2px;height:2px;bo
 #theme{color:var(--text);padding:8px;margin-right:-8px}#theme:hover{color:var(--link)}#theme svg{width:21px;height:21px}
 #about{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(108deg,var(--bg) 27%,var(--sky));border-bottom:1px solid var(--line)}
 .waves{position:absolute;right:0;bottom:0;width:65%;height:75%;z-index:-1;pointer-events:none;color:var(--plot)}
-.bio{display:grid;grid-template-columns:1fr 32%;gap:8%;align-items:center;padding-block:clamp(48px,5vw,74px)}
+.bio{display:grid;grid-template-columns:1fr 35%;gap:5%;align-items:center;padding-block:clamp(48px,5vw,74px)}
 h1{font-size:clamp(3rem,5.1vw,4.65rem);letter-spacing:-.048em;line-height:1.07}
 .role{font-size:clamp(1.15rem,1.6vw,1.37rem);margin-top:12px;line-height:1.4;color:var(--ink);letter-spacing:-.017em}
 .role strong{font-weight:550;color:var(--link)}
@@ -39,8 +39,8 @@ h1{font-size:clamp(3rem,5.1vw,4.65rem);letter-spacing:-.048em;line-height:1.07}
 .profiles{margin-top:27px;gap:9px 21px;flex-wrap:wrap}
 .profiles a,.actions a,.actions button,.buttons a,.buttons button,.package a{display:inline-flex;align-items:center;gap:7px;font-weight:500;font-size:.95rem}
 .profiles svg.ico{width:19px;height:19px}
-figure{width:100%;justify-self:end;overflow:hidden;border-radius:18px;aspect-ratio:.94;background:var(--soft)}
-figure img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.5);transform-origin:52% 52%}
+figure{width:100%;justify-self:end;align-self:center}
+figure img{display:block;width:100%;height:auto;object-fit:contain}
 #publications,#software{padding-block:50px 24px}
 .heading,.modalhead,footer{justify-content:space-between;gap:16px}
 .heading{border-bottom:1px solid var(--line);padding-bottom:19px;flex-wrap:wrap;align-items:baseline}
@@ -73,7 +73,7 @@ pre{font: .9rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere;white-space:p
 @media(max-width:760px){
 header .wrap{height:63px}nav{gap:17px;font-size:.9rem}.logo{font-size:1.72rem}#theme{margin-left:-6px}#theme svg{width:19px}
 .bio{grid-template-columns:minmax(0,1fr) 29%;gap:22px 14px;padding-block:35px}.copy{display:contents}
-.identity{grid-column:1;grid-row:1}figure{grid-column:2;grid-row:1;max-width:164px;border-radius:12px}
+.identity{grid-column:1;grid-row:1}figure{grid-column:2;grid-row:1;max-width:164px}
 .intro,.profiles{grid-column:1/-1;margin:0}.intro{max-width:none}.waves{top:0;height:205px;mask-image:linear-gradient(black 60%,transparent)}
 h1{font-size:clamp(2.25rem,7.2vw,3.1rem);line-height:1.04}.role{font-size:1.08rem;margin-top:9px}.profiles a{font-size:.9rem;gap:5px}
 #publications,#software{padding-top:32px}.heading{flex-direction:column;gap:16px;padding-bottom:11px}.filters{width:100%;gap:clamp(15px,4vw,24px)}.filters button{font-size:.92rem}.filters button[aria-pressed=true]:after{bottom:-12px}
@@ -82,7 +82,7 @@ article{grid-template-columns:1fr;gap:6px;padding:20px 0}.date{font-size:.92rem;
 }
 @media(max-width:500px){
 .wrap{width:90%}.profiles{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 29px}
-figure{aspect-ratio:.82}.bio{grid-template-columns:1fr 33%}h1{font-size:clamp(2.1rem,9.8vw,3rem)}
+.bio{grid-template-columns:1fr 33%}h1{font-size:clamp(2.1rem,9.8vw,3rem)}
 .role{font-size:1rem}.filters{justify-content:space-between;gap:0}.filters button{font-size:.875rem}
 }
 @media(max-width:370px){nav{gap:11px;font-size:.83rem}.filters{display:grid;grid-template-columns:auto auto;gap:10px}.filters button{text-align:left}.filters button[aria-pressed=true]:after{bottom:-1px}.logo{font-size:1.45rem}}
